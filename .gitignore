@@ -1,0 +1,17 @@
+# Ігноруємо важкі та службові файли
+node_modules/
+dist/
+build/
+out/
+*.log
+*.exe
+*.dll
+*.zip
+*.7z
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
